@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f6f9;
+            scroll-behavior: smooth;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #111827;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .logo {
+            color: #fff;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #d1d5db;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffffff;
+        }
+
+        /* ABOUT PAGE BODY */
+        .container {
+            margin-top: 100px;
+            padding: 60px;
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #111827;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #374151;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            padding: 20px;
+            background: white;
+            box-shadow: 0px 4px 25px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">MyWebsite</div>
+    <ul>
+        <li><a href="index/">Home</a></li>
+        <li><a href="about/" style="color: #fff;">About</a></li>
+        <li><a href="contact/">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ABOUT CONTENT -->
+<div class="container">
+    <h1>About Us</h1>
+    <p>
+        Our company is dedicated to building premium-quality websites, applications, 
+        and digital platforms that transform businesses.
+    </p>
+
+    <div class="highlight">
+        <p>
+            We combine creativity, technology, and strategy to create digital products 
+            that stand out in today’s competitive world.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

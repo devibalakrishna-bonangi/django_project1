@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Home Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f6f9;
+            scroll-behavior: smooth;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #111827;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .logo {
+            color: #fff;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #d1d5db;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffffff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 0px 5px 20px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero a {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .hero a:hover {
+            background: #1d4ed8;
+        }
+
+        /* ABOUT SECTION */
+        .section {
+            padding: 80px 60px;
+            background: white;
+            margin-top: 50px;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+
+        .section p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #4b5563;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            background: #111827;
+            color: white;
+            padding: 80px 60px;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #0f172a;
+            padding: 20px;
+            text-align: center;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 38px; }
+            nav ul li { margin-left: 10px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">MyWebsite</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="about/">About</a></li>
+        <li><a href="contact/">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome to Our Premium Website</h1>
+        <p>Modern. Clean. Professional Design Just for You.</p>
+        <a href="#about">Learn More</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        We are a modern web solutions company providing high-quality websites, 
+        mobile apps, and digital experiences.  
+        Our mission is to deliver visually stunning and high-performance digital products.
+    </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@example.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Location: Hyderabad, India</p>
+</section>
+
+<footer>
+    © 2025 MyWebsite. All Rights Reserved.
+</footer>
+
+</body>
+</html>
